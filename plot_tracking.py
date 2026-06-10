@@ -26,12 +26,11 @@ plt.ylabel('Joint Angle [deg]')
 plt.title('Joint Tracking')
 plt.grid(True)
 plt.legend()
-plt.show()
 
 plt.savefig(
     "Joint_Tracking.png",
     dpi=300,
     bbox_inches="tight"
 )
-
+plt.show()
 plt.close()
