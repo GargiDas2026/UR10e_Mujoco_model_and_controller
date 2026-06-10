@@ -1,16 +1,7 @@
-# import mujoco
-# import mujoco.viewer
+## These small code snippets are for understanding your MJCF file 
+#in a better way. 
 
-# model = mujoco.MjModel.from_xml_path("scene.xml")
-# data = mujoco.MjData(model)
-
-# with mujoco.viewer.launch_passive(model, data) as viewer:
-#     while viewer.is_running():
-#         mujoco.mj_step(model, data)
-#         viewer.sync()
-
-#========================
-
+#===============================================
 # import mujoco
 # import mujoco.viewer
 
@@ -19,7 +10,7 @@
 
 # mujoco.viewer.launch(model, data)
 
-#====================
+#=====================================================
 
 # import mujoco
 

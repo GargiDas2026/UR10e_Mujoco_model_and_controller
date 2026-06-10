@@ -1,33 +1,6 @@
-# import mujoco
-# import mujoco.viewer
-# import numpy as np
-# import time
-
-# model = mujoco.MjModel.from_xml_path("scene.xml")
-# data = mujoco.MjData(model)
-
-# # Desired joint configuration (radians)
-# q_des = np.deg2rad([
-#     30,     # shoulder_pan
-#    -60,     # shoulder_lift
-#     90,     # elbow
-#    -45,     # wrist_1
-#     30,     # wrist_2
-#      0      # wrist_3
-# ])
-
-# # Set desired joint positions
-# data.ctrl[:] = q_des
-
-# with mujoco.viewer.launch_passive(model, data) as viewer:
-
-#     while viewer.is_running():
-
-#         mujoco.mj_step(model, data)
-
-#         viewer.sync()
-
-#         time.sleep(model.opt.timestep)
+# For UR10e the joints have inbuild PD controller (the Menagerie UR10e uses position servos, not pure torque actuators.)
+# data.ctrl[i] is interpreted as a "desired joint position, not a torque."
+#
 
 
 import mujoco
